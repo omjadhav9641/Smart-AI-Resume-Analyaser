@@ -1,4 +1,9 @@
 """
+--------- pip install streamlit -------------------
+
+--------- python -m streamlit run app.py-----------
+
+
 Smart Resume AI - Main Application
 """
 import streamlit as st
