@@ -10,7 +10,7 @@ import streamlit as st
 
 # Set page config at the very beginning
 st.set_page_config(
-    page_title="Smart Resume AI",
+    page_title="Smart AI Resume Analyser",
     page_icon="🚀",
     layout="wide"
 )
@@ -27,7 +27,7 @@ from config.database import (
 )
 from config.job_roles import JOB_ROLES
 from config.courses import COURSES_BY_CATEGORY, RESUME_VIDEOS, INTERVIEW_VIDEOS, get_courses_for_role, get_category_for_role
-from dashboard.dashboard import DashboardManager
+from dashboard.dashboard import DashboardManager 
 import requests
 from streamlit_lottie import st_lottie
 import plotly.graph_objects as go
@@ -36,7 +36,7 @@ import io
 from docx import Document
 from docx.shared import Inches, Pt
 from docx.enum.text import WD_ALIGN_PARAGRAPH
-from feedback.feedback import FeedbackManager
+
 from ui_components import (
     apply_modern_styles, hero_section, feature_card, about_section, 
     page_header, render_analytics_section, render_activity_section, 
@@ -83,10 +83,8 @@ class ResumeApp:
             "🏠 HOME": self.render_home,
             "🔍 RESUME ANALYZER": self.render_analyzer,
             "📝 RESUME BUILDER": self.render_builder,
-            "📊 DASHBOARD": self.render_dashboard,
-            "🎯 JOB SEARCH": self.render_job_search,
-            "💬 FEEDBACK": self.render_feedback_page,
-            "ℹ️ ABOUT": self.render_about
+           
+            
         }
         
         # Initialize dashboard manager
@@ -1019,20 +1017,20 @@ class ResumeApp:
         # Profile Section
         st.markdown(f"""
             <div class="profile-section">
-                <img src="{image_base64 if image_base64 else 'https://avatars.githubusercontent.com/Hunterdii'}" 
-                     alt="Het Patel" 
+                <img src="{'https://th.bing.com/th/id/OIG3.0yAQRzHzmFCsKDH_Mcg9?pid=ImgGn'}" 
+                     alt="Team Innovator's" 
                      class="profile-image"
-                     onerror="this.onerror=null; this.src='https://avatars.githubusercontent.com/Hunterdii';">
-                <h2 class="profile-name">Het Patel (Hunterdii)</h2>
+                     onerror="this.onerror=null; this.src='https://avatars.githubusercontent.com/u/204067899?s=400&u=03871260b021722cb73ca6d8754a16aee4d63c59&v=4';">
+                <h2 class="profile-name">Team Innovator's</h2>
                 <p class="profile-title">Full Stack Developer & AI/ML Enthusiast</p>
                 <div class="social-links">
-                    <a href="https://github.com/Hunterdii" class="social-link" target="_blank">
+                    <a href="https://github.com/omjadhav9641" class="social-link" target="_blank">
                         <i class="fab fa-github"></i>
                     </a>
-                    <a href="https://www.linkedin.com/in/patel-hetkumar-sandipbhai-8b110525a/" class="social-link" target="_blank">
+                    <a href="https://www.linkedin.com/" class="social-link" target="_blank">
                         <i class="fab fa-linkedin"></i>
                     </a>
-                    <a href="mailto:hunterdii9879@gmail.com" class="social-link" target="_blank">
+                    <a href="mailto:omjadhav9641@gmail.com" class="social-link" target="_blank">
                         <i class="fas fa-envelope"></i>
                     </a>
                 </div>
